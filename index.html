@@ -1,53 +1,58 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Happy Birthday Muskan 💗</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Muskan 💗</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="sparkles" aria-hidden="true">✦　♡　✧　♡　✦</div>
-  <main class="wrap">
-    <p class="eyebrow">A little website, made with lots of love</p>
-    <h1>Happy Birthday,<br><span>Muskan!</span> 🎂</h1>
-    <p class="subtitle">Today is all about your smile, your happiness, and the wonderful person you are.</p>
-    <button id="surpriseBtn" class="primary">Open your surprise 💌</button>
 
-    <section id="letter" class="letter hidden">
-      <h2>To my dearest friend 💗</h2>
-      <p>Wishing you a day full of laughter, beautiful memories, and all the happiness you deserve. Thank you for being you. Keep smiling always!</p>
-      <p class="sign">With lots of care, <span>Your friend</span></p>
-    </section>
+<header>
+  <h1>Happy Birthday, Muskan! 🎂💗</h1>
+  <p>A special day for a special friend!</p>
+  <button onclick="showWish()">Open Your Surprise 💌</button>
+</header>
 
-    <section class="panel">
-      <h2>A little birthday magic ✨</h2>
-      <p>Make a wish and let the happiness begin!</p>
-      <button id="wishBtn" class="secondary">Make a wish 🌟</button>
-      <div id="confetti" class="confetti" aria-live="polite"></div>
-    </section>
+<section id="wish">
+  <h2>Dear Muskan ❤️</h2>
+  <p>Happy Birthday! May your life always be filled with happiness,
+  beautiful memories, success and endless smiles. Keep shining always!</p>
+</section>
 
-    <section class="panel">
-      <h2>Our memories 📸</h2>
-      <p>Add your favourite photos together here.</p>
-      <label class="upload">Choose photos
-        <input id="photoInput" type="file" accept="image/*" multiple>
-      </label>
-      <div id="gallery" class="gallery"></div>
-    </section>
+<section>
+  <h2>Our Memories 📸</h2>
+  <div class="gallery">
+    <img src="memory-1.jpg" alt="Memory 1">
+    <img src="memory-2.jpg" alt="Memory 2">
+    <img src="memory-3.jpg" alt="Memory 3">
+    <img src="memory-4.jpg" alt="Memory 4">
+    <img src="memory-5.jpg" alt="Memory 5">
+    <img src="memory-6.jpg" alt="Memory 6">
+    <img src="memory-7.jpg" alt="Memory 7">
+    <img src="memory-8.jpg" alt="Memory 8">
+    <img src="memory-9.jpg" alt="Memory 9">
+  </div>
+</section>
 
-    <section class="panel">
-      <h2>Birthday soundtrack 🎶</h2>
-      <p>Choose a song to play while exploring your surprise.</p>
-      <label class="upload">Choose music
-        <input id="musicInput" type="file" accept="audio/*">
-      </label>
-      <audio id="player" controls></audio>
-      <p class="tiny">Music starts only after you press play.</p>
-    </section>
+<section>
+  <h2>Your Birthday Song 🎶</h2>
+  <audio controls>
+    <source src="birthday-song.mp3" type="audio/mpeg">
+  </audio>
+  <p>Play and enjoy your special song! 💕</p>
+</section>
 
-    <footer>Made with 💗 for Muskan · Keep shining!</footer>
-  </main>
-  <script src="script.js"></script>
+<footer>
+  Made with ❤️ for Muskan
+</footer>
+
+<script>
+function showWish() {
+  document.getElementById("wish").style.display = "block";
+  document.getElementById("wish").scrollIntoView({behavior:"smooth"});
+}
+</script>
+
 </body>
 </html>
